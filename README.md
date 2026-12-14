@@ -17,7 +17,7 @@ openFPGALoader -b tangnano9k hello.fs        # into SRAM; gone after a power cyc
 openFPGALoader -b tangnano9k -f hello.fs     # into flash; stays
 ```
 
-`pull` prints where it saved `hello.fs`. FabricGate does not write to the board; any tool that
+`pull` prints where it saved `hello.fs`. The FabricGate CLI does not write to the board; any tool that
 takes a Gowin `.fs` file works (openFPGALoader, Gowin Programmer).
 
 ## Build it yourself
